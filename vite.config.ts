@@ -14,6 +14,7 @@ export default defineConfig(({ command }) => ({
         "@modelcontextprotocol/sdk",
         "@modelcontextprotocol/sdk/server/mcp.js",
         "@modelcontextprotocol/sdk/server/streamableHttp.js",
+        "@modelcontextprotocol/sdk/server/stdio.js",
         "@modelcontextprotocol/sdk/types.js",
         "express",
         "zod",
